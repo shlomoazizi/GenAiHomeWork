@@ -1,0 +1,7 @@
+Bonus — Think about it
+1.	Why can't you call #spray() from outside the class?
+Because is private function
+2.	What's the difference between a static property and a regular instance property?
+Static is shared across the whole class, and regular is only for the specific object
+3.	What is the point of abstraction — why not just make everything public?
+אין טעם לחשוף למשצשמ הקצה את כל החישובים הפנימים. שיהיה לו קל להפעיל רק מה שצריך
